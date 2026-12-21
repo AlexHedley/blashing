@@ -4,7 +4,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="BlazingStory" Version="1.0.0-preview.91" />
+    <PackageVersion Include="BlazingStory" Version="1.0.0-preview.105" />
     <PackageVersion Include="bunit" Version="2.13.3" />
     <PackageVersion Include="coverlet.collector" Version="10.1.0" />
     <PackageVersion Include="Excubo.Blazor.Grids" Version="3.1.78" />
